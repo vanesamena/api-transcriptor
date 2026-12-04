@@ -1,0 +1,2 @@
+# Dependencias solo para correr los tests (no requieren GPU ni internet).
+pytest>=8.0
